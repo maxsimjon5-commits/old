@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дар бораи ман — Абдурахмонов</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page">
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb">
+            <span class="current">Дар बारेи ман</span>
+        </div>
+
+        <!-- Main Info Card -->
+        <div class="card">
+            <div class="card-top">
+                <h1>Дар бораи ман</h1>
+                <div class="subtitle">Маълумоти шахсӣ</div>
+            </div>
+            <div class="info-list">
+                <div class="info-row">
+                    <div class="info-icon">👤</div>
+                    <div class="info-content">
+                        <div class="info-label">Ном ва насаб</div>
+                        <div class="info-value">Абдурахмов Абдусаттор Абдучабборович</div>
+                    </div>
+                </div>
+                <div class="info-row">
+                    <div class="info-icon">📅</div>
+                    <div class="info-content">
+                        <div class="info-label">Санаи таввалуд</div>
+                        <div class="info-value">05 январи 2011</div>
+                    </div>
+                </div>
+                <div class="info-row">
+                    <div class="info-icon">🏫</div>
+                    <div class="info-content">
+                        <div class="info-label">Мактаб</div>
+                        <div class="info-value">Горки №1</div>
+                    </div>
+                </div>
+                <div class="info-row">
+                    <div class="info-icon">💻</div>
+                    <div class="info-content">
+                        <div class="info-label">Машғулият</div>
+                        <div class="info-value">Барои барномасозӣ ба илмхона меравам</div>
+                    </div>
+                </div>
+                <div class="info-row">
+                    <div class="info-icon">🚀</div>
+                    <div class="info-content">
+                        <div class="info-label">Касб</div>
+                        <div class="info-value highlight">Барномасоз</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Age Card -->
+        <div class="age-card">
+            <div class="age-display">
+                <div class="num" id="ageNum">15</div>
+                <div class="word">Сол</div>
+            </div>
+            <div class="age-text">
+                <strong>Синну сол</strong>
+                <span id="ageDays">Ҳисоб карда мешавад...</span>
+            </div>
+        </div>
+
+        <!-- Skills Tags -->
+        <div class="tags-section">
+            <h3>Ҳунарҳо ва манфиатҳо</h3>
+            <div class="tags">
+                <a class="tag" href="programming.html"><span class="dot"></span> Барномасозӣ</a>
+                <a class="tag" href="htmlcss.html"><span class="dot"></span> HTML / CSS</a>
+                <div class="tag"><span class="dot"></span> JavaScript</div>
+                <div class="tag"><span class="dot"></span> Instagram</div>
+                <div class="tag"><span class="dot"></span> Технология</div>
+            </div>
+        </div>
+
+        <!-- Floating Left Arrow -->
+        <a class="floating-back" href="index.html" aria-label="Баргаштан ба аввал">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </a>
+
+    </div>
+
+    <script>
+        // Calculate age dynamically
+        function calcAge() {
+            const birth = new Date(2011, 0, 5); // Jan 5, 2011
+            const now = new Date();
+
+            let years = now.getFullYear() - birth.getFullYear();
+            let months = now.getMonth() - birth.getMonth();
+            let days = now.getDate() - birth.getDate();
+
+            if (days < 0) { months--; }
+            if (months < 0) { years--; months += 12; }
+
+            const totalDays = Math.floor((now - birth) / (1000 * 60 * 60 * 24));
+
+            document.getElementById('ageNum').textContent = years;
+            document.getElementById('ageDays').textContent =
+                `Аллакай ${totalDays.toLocaleString()} рӯз зиндагӣ карда!`;
+        }
+
+        calcAge();
+    </script>
+</body>
+</html>

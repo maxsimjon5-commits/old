@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML ва CSS — Сохтан ва Стил</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'DM Sans', Arial, sans-serif;
+            background: radial-gradient(135deg, #0b1b5f 0%, #3d0c62 45%, #ff5d8f 100%);
+            color: #f9f9ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            overflow-x: hidden;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(112,214,255,0.22) 0%, transparent 40%),
+                radial-gradient(circle at 85% 15%, rgba(255,142,251,0.18) 0%, transparent 35%),
+                radial-gradient(circle at 50% 80%, rgba(255,255,255,0.12) 0%, transparent 40%);
+            pointer-events: none;
+            z-index: 0;
+        }
+        .page {
+            width: 100%;
+            max-width: 920px;
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.16);
+            border-radius: 24px;
+            padding: 32px;
+            box-shadow: 0 30px 80px rgba(0,0,0,0.25);
+            backdrop-filter: blur(14px);
+            position: relative;
+            z-index: 1;
+        }
+        h1 {
+            margin-top: 0;
+            font-size: 2rem;
+            color: #ffffff;
+            font-weight: 800;
+            text-shadow: 0 0 20px rgba(112, 214, 255, 0.8),
+                         0 0 40px rgba(255, 142, 251, 0.6);
+            letter-spacing: 0.5px;
+        }
+        p {
+            line-height: 1.75;
+            margin: 1rem 0;
+            color: #000000;
+            text-shadow: none;
+        }
+        .highlight {
+            color: #70d6ff;
+            font-weight: 700;
+            text-shadow: none;
+        }
+        .link {
+            display: inline-block;
+            margin-top: 1.5rem;
+            color: #70d6ff;
+            text-decoration: none;
+            border-bottom: 1px dashed rgba(112,214,255,0.8);
+            text-shadow: none;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+        .link:hover {
+            color: #70d6ff;
+            border-bottom-color: #70d6ff;
+            opacity: 0.8;
+        }
+        code {
+            color: #0a0a0a;
+            background: rgba(112, 214, 255, 0.25);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            text-shadow: none;
+        }
+    </style>
+</head>
+<body>
+    <article class="page">
+        <h1>HTML ва CSS — забонҳо барои сохтани саҳифаҳои веб</h1>
+        <p>
+            HTML (HyperText Markup Language) ва CSS (Cascading Style Sheets) ду забони асосии тарроҳӣ ва сохтани вебсайтҳо мебошанд. HTML сохтор ва мундариҷаро муайян мекунад: сарлавҳаҳо, параграфҳо, рӯйхатҳо, тасвирҳо ва таблиғот. CSS бошад намуди визуалиро танзим мекунад: рангҳо, фарсудаҳо, фосилаи сатҳҳо, инчунин ҷойгиркунии элементҳоро дар экран. Академияи веб барои ҳама донишҷӯён ва барномасозҳои навбунёд аз ҳамин ду забон оғоз мешавад.
+        </p>
+        <p>
+            Саҳифаро бидуни HTML ба вуҷуд овардан мумкин нест. Яке аз аввалин корҳо эҷоди файли <span class="highlight">index.html</span> бо сохтори оддӣ мебошад. Дар дохили <code>&lt;body&gt;</code> шумо унвон, матн ва пайвандҳо мегузоред. CSS дар файли ҷудогона ё баъд аз теги <code>&lt;style&gt;</code> навишта мешавад, то саҳифа зебо ва мутобиқ ба экранҳои гуногун шавад. Ин ду забон ҳамзамон кор мекунанд: HTML дода медиҳад, CSS онро ба шакли бинона ва ҷолиб табдил медиҳад.
+        </p>
+        <p>
+            Барои сохтани саҳифаи оддӣ ба шумо камтар аз як соат лозим аст. Аввал теги асосиро менависед: <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;title&gt;</code>, <code>&lt;body&gt;</code>. Баъд як блок барои сарлавҳа ва баъзе параграфҳо мегузоред. Сипас бо CSS ранги фон, шрифту андоза ва радиуси кунҷҳоро илова мекунед. Инро дар браузери худ кушода мебинед ва ҳар боре, ки CSS-ро тағйир медиҳед, натиҷаи визуалиро дар экран мебинед.
+        </p>
+        <p>
+            Муҳими кор ин таҷриба кардан аст. Бо HTML аввал саҳифа созед, пас бо CSS онро ҳарранг кунед. Ба саҳифа ду сутун ё карточка илова кунед, ба элементҳо эффектҳои кашидани об ё соя гузоред. Пас аз ин шумо метавонед воқеан ба кор бо Grid ва Flexbox гузаред — инҳо механизмҳои дарозкӯла барои ҷойгиркунии муосир мебошанд. Барномасозоне, ки HTML/CSS-ро хуб медонанд, метавонанд саҳифаҳои рост ва шавқовари интернетӣ бикунанд.
+        </p>
+        <p>
+            Ин саҳифа худ намунаи оддӣ ва ҳамзамон муосир аст. Ҳамчун як тарзи омӯзиш, кӯшиш кунед ин саҳифаро таҳрир кунед: рангҳоро, фонтҳоро ва масофаи блокҳоро тағйир диҳед. Ин амал на танҳо илмро меомӯзонад, балки ба шумо эътимод мебахшад, ки ҳар гуна идеяро бо HTML ва CSS ба шакли воқеӣ табдил диҳед.
+        </p>
+        <a class="link" href="programming.html">Баргаштан ба саҳифаи Барномасозӣ</a>
+    </article>
+</body>
+</html>
